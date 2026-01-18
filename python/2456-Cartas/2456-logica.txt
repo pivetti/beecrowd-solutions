@@ -1,0 +1,36 @@
+Beecrowd 2456 - Cartas
+
+Descrição do Problema:
+Beatriz retira cinco cartas do topo de um baralho e as coloca em sequência. Cada carta possui 
+um valor inteiro entre 1 e 13, sendo que todas são distintas.
+
+O objetivo do programa é determinar se a sequência de cartas está:
+- Crescente: imprimir C
+- Decrescente: imprimir D
+- Não ordenada: imprimir N
+
+
+Entrada:
+- Uma única linha contendo cinco números inteiros, separados por espaço.
+- Os valores estão no intervalo de 1 a 13.
+- Todos os valores são distintos.
+
+Exemplo de Entrada
+- 1 2 3 4 5
+
+
+Saída:
+Uma única letra maiúscula:
+- C para ordem crescente
+- D para ordem decrescente
+- N caso contrário
+
+Exemplo de Saída
+- C
+
+
+Estratégia da Solução:
+A solução percorre a lista de números comparando cada elemento com o próximo, verificando simultaneamente se a sequência pode ser:
+- totalmente crescente
+- totalmente decrescente
+Caso nenhuma das condições seja satisfeita, a sequência é considerada não ordenada.
